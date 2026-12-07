@@ -11,7 +11,7 @@ Business Questions:
   3. Which days of the week receive the most IT support tickets, and how does
      ticket volume relate to the total amount billed to clients in the end?
 
-# AI USE: Debugger (Ai was used to help debug the code and find errors in the code in multiple different exercises. Ai also assistex in recomending ways to improve the visual of the project in multiple areas and make it easier for a reader to understand and interprate.)
+# AI USE: Debugger (Ai was used to help debug the code and find errors in the code in multiple different exercises. Ai also assisted in recomending ways to improve the visual of the project in multiple areas and make it easier for a reader to understand and interprate.)
 """
 
 
